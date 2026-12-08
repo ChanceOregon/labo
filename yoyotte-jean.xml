@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eac-cpf xmlns="urn:isbn:1-931666-33-4" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <control>
+    <recordId>IdRef.fr_069613559</recordId>
+    <languageDeclaration>
+      <language languageCode="fre">français</language>
+      <script scriptCode="Latn">latin</script>
+    </languageDeclaration>
+    <conventionDeclaration>
+      <abbreviation>conventionDeclaration</abbreviation>
+      <citation>Normalisation des dates : ISO 8601-2</citation>
+    </conventionDeclaration>
+    <localTypeDeclaration>
+      <abbreviation>detailLevel</abbreviation>
+      <citation>http://ica-atom.org/doc/RS-2#5.4</citation>
+    </localTypeDeclaration>
+    <localControl localType="detailLevel">
+      <term>Moyen</term>
+    </localControl>
+    <sources>
+      <source>
+        <sourceEntry>M.L. Bierbrier, Who was Who in Egyptology (1972), Londres, 2019 (5e éd.), p. 505, s.v. « Yoyotte, Jean ».
+
+Chr. Zivie-Coche, « Jean Yoyotte », article en ligne sur Dictionnaire prosopographique de l’EPHE, https://prosopo.ephe.psl.eu/jean-yoyotte, consulté le 19 avril 2021.</sourceEntry>
+      </source>
+    </sources>
+  </control>
+  <cpfDescription>
+    <identity>
+      <entityType>person</entityType>
+      <nameEntry>
+        <part>Yoyotte, Jean</part>
+        <authorizedForm>conventionDeclaration</authorizedForm>
+      </nameEntry>
+    </identity>
+    <description>
+      <existDates>
+        <date>1927-08-04/2009-07-01</date>
+      </existDates>
+      <biogHist id="md5-82df78419e81a5ff5f1be10d3cc39e3c">
+        <p>Égyptologue français.</p>
+      </biogHist>
+      <occupations>
+        <occupation>
+          <term>Égyptologue</term>
+        </occupation>
+        <occupation>
+          <term>Membre scientifique de l'Ifao</term>
+        </occupation>
+      </occupations>
+    </description>
+    <relations>
+      <resourceRelation resourceRelationType="subjectOf" xlink:href="https://atom.ifao.egnet.net/index.php/tapuscrit-de-la-version-originale-en-anglais" xlink:type="simple">
+        <relationEntry>Tapuscrit de la version originale en anglais</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="subjectOf" xlink:href="https://atom.ifao.egnet.net/index.php/tapuscrit-de-la-premiere-version-de-la-traduction" xlink:type="simple">
+        <relationEntry>Tapuscrit de la première version de la traduction</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="subjectOf" xlink:href="https://atom.ifao.egnet.net/index.php/tapuscrit-de-la-premiere-version-de-la-traduction-2" xlink:type="simple">
+        <relationEntry>Tapuscrit de la première version de la traduction</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="subjectOf" xlink:href="https://atom.ifao.egnet.net/index.php/tapuscrit-de-la-deuxieme-version-de-la-traduction" xlink:type="simple">
+        <relationEntry>Tapuscrit de la deuxième version de la traduction</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/fonds-jean-yoyotte" xlink:type="simple">
+        <relationEntry>Fonds Jean Yoyotte</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/soleb" xlink:type="simple">
+        <relationEntry>Soleb</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/rapport-d-activite" xlink:type="simple">
+        <relationEntry>Rapport d’activité</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/notice-sur-les-ruines-de-soleb" xlink:type="simple">
+        <relationEntry>Notice sur les ruines de Soleb</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/abou-simbel" xlink:type="simple">
+        <relationEntry>Abou Simbel</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/rapport-d-activite-2" xlink:type="simple">
+        <relationEntry>Rapport d’activité</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/rapport-sur-la-publication-des-temples-d-abou-simbel" xlink:type="simple">
+        <relationEntry>Rapport sur la publication des temples d’Abou Simbel</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/delta-du-nil" xlink:type="simple">
+        <relationEntry>Delta du Nil</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/recensement-des-cartes-du-survey" xlink:type="simple">
+        <relationEntry>Recensement des cartes du survey</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/recensement-des-cartes-du-survey-2" xlink:type="simple">
+        <relationEntry>Recensement des cartes du survey</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/varia" xlink:type="simple">
+        <relationEntry>Varia</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/rapports-d-activite" xlink:type="simple">
+        <relationEntry>Rapports d’activité</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/liste-des-projets-prevus-pour-1955" xlink:type="simple">
+        <relationEntry>Liste des projets prévus pour 1955</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/liste-des-publications-proposees-aux-presses-de-linstitut-francais-darcheologie-orientale" xlink:type="simple">
+        <relationEntry>Liste des publications proposées aux presses de l'Institut français d'archéologie orientale</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/liste-des-projets-relatifs-aux-inscriptions-cariennes" xlink:type="simple">
+        <relationEntry>Liste des projets relatifs aux inscriptions cariennes</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/rapport-d-activite-1954-1955" xlink:type="simple">
+        <relationEntry>Rapport d’activité 1954-1955</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/rapport-d-activite-1955-1956" xlink:type="simple">
+        <relationEntry>Rapport d’activité 1955-1956</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/notes-5" xlink:type="simple">
+        <relationEntry>Notes</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/notes-sur-une-statue-privee" xlink:type="simple">
+        <relationEntry>Notes sur une statue privée</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://atom.ifao.egnet.net/index.php/notes-sur-un-oushebti-de-hor-oudja" xlink:type="simple">
+        <relationEntry>Notes sur un oushebti de Hor-Oudja</relationEntry>
+      </resourceRelation>
+    </relations>
+  </cpfDescription>
+</eac-cpf>

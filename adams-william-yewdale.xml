@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eac-cpf xmlns="urn:isbn:1-931666-33-4" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <control>
+    <recordId>IdRef.fr_029855748</recordId>
+    <languageDeclaration>
+      <language languageCode="fre">français</language>
+      <script scriptCode="Latn">latin</script>
+    </languageDeclaration>
+    <conventionDeclaration>
+      <abbreviation>conventionDeclaration</abbreviation>
+      <citation>Normalisation des dates : ISO 8601-2</citation>
+    </conventionDeclaration>
+    <localTypeDeclaration>
+      <abbreviation>detailLevel</abbreviation>
+      <citation>http://ica-atom.org/doc/RS-2#5.4</citation>
+    </localTypeDeclaration>
+    <localControl localType="detailLevel">
+      <term>Moyen</term>
+    </localControl>
+    <sources>
+      <source>
+        <sourceEntry>M. Udvardy, « William Y. Adams », Anthropology News, 6 août 2021, https://www.anthropology-news.org/articles/william-y-adams/.</sourceEntry>
+      </source>
+    </sources>
+  </control>
+  <cpfDescription>
+    <identity>
+      <entityType>person</entityType>
+      <nameEntry>
+        <part>Adams, William Yewdale</part>
+        <authorizedForm>conventionDeclaration</authorizedForm>
+      </nameEntry>
+    </identity>
+    <description>
+      <existDates>
+        <date>1927-08-06/2019-08-22</date>
+      </existDates>
+      <biogHist id="md5-b60d47af61746747b023042ee243cb33">
+        <p>Archéologue et anthropologue américain.</p>
+        <p>William Adams s’est principalement consacré à l’étude de la Nubie antique.</p>
+        <p>Il entame sa formation universitaire à l’université de Stanford, avant de s’engager dans la Marine pour un an en 1945. Il reprend ensuite ses études en anthropologie à l’université de Berkeley en Californie où il obtient sa licence avant de poursuivre avec un master à l’université d’Arizona. En 1955, il épouse l’anthropologue Nettie Alice Kessler qui l’assistera dans ses recherches. En 1957, il obtient son doctorat de l'université d'Arizona avec une thèse portant sur le rôle du commerce dans les communautés Navajos.</p>
+        <p>Il travaille ensuite pour le Museum of Northern Arizona, documentant les environs des rivières San Juan et Colorado en prévision de la construction du barrage du Glen Canyon. En 1959, il effectue des photos aériennes au Soudan pour le compte de l’UNESCO, lors de la recherche de sites archéologiques à documenter en prévision de la construction du barrage d’Assouan. Suite à ces recherches, William Adams établit une typologie de la poterie nubienne.</p>
+        <p>De 1959 à 1966, il dirige des fouilles à Faras, Meinarti et Kulubnarti et de 1972 à 1988, il collabore avec l'Egypt Exploration Society lors des fouilles du site de Qasr Ibrim.</p>
+        <p>Ses travaux lui valent d'être décoré de la médaille de l’Ordre des Deux Nils en 2005 par le président soudanais à Khartoum.</p>
+      </biogHist>
+      <occupations>
+        <occupation>
+          <term>Archéologue</term>
+        </occupation>
+        <occupation>
+          <term>Anthropologue</term>
+        </occupation>
+      </occupations>
+    </description>
+  </cpfDescription>
+</eac-cpf>

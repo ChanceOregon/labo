@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eac-cpf xmlns="urn:isbn:1-931666-33-4" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <control>
+    <recordId>IdRef.fr_033464553</recordId>
+    <languageDeclaration>
+      <language languageCode="fre">français</language>
+      <script scriptCode="Latn">latin</script>
+    </languageDeclaration>
+    <conventionDeclaration>
+      <abbreviation>conventionDeclaration</abbreviation>
+      <citation>Normalisation des dates : ISO 8601-2</citation>
+    </conventionDeclaration>
+    <localTypeDeclaration>
+      <abbreviation>detailLevel</abbreviation>
+      <citation>http://ica-atom.org/doc/RS-2#5.4</citation>
+    </localTypeDeclaration>
+    <localControl localType="detailLevel">
+      <term>Moyen</term>
+    </localControl>
+    <sources>
+      <source>
+        <sourceEntry>D. Valbelle, « Paul Barguet (1915-2012) », BIFAO 112, 2013, p. 7-10.
+
+M.L. Bierbrier, Who was Who in Egyptology (1972), Londres, 2019 (5e éd.), p. 34, s.v. « Barguet, Paul ».</sourceEntry>
+      </source>
+    </sources>
+  </control>
+  <cpfDescription>
+    <identity>
+      <entityType>person</entityType>
+      <nameEntry>
+        <part>Barguet, Paul</part>
+        <authorizedForm>conventionDeclaration</authorizedForm>
+      </nameEntry>
+    </identity>
+    <description>
+      <existDates>
+        <date>1915-09-08/2012-02-01</date>
+      </existDates>
+      <biogHist id="md5-112f6b477d0e8fee1f7645aefdfe5121">
+        <p>Égyptologue français.</p>
+      </biogHist>
+      <occupations>
+        <occupation>
+          <term>Égyptologue</term>
+        </occupation>
+        <occupation>
+          <term>Membre scientifique de l'Ifao</term>
+        </occupation>
+      </occupations>
+    </description>
+    <relations>
+      <resourceRelation resourceRelationType="subjectOf" xlink:href="https://atom.ifao.egnet.net/index.php/premier-manuscrit" xlink:type="simple">
+        <relationEntry>Premier manuscrit</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="subjectOf" xlink:href="https://atom.ifao.egnet.net/index.php/deuxieme-manuscrit" xlink:type="simple">
+        <relationEntry>Deuxième manuscrit</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="subjectOf" xlink:href="https://atom.ifao.egnet.net/index.php/troisieme-manuscrit" xlink:type="simple">
+        <relationEntry>Troisième manuscrit</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="subjectOf" xlink:href="https://atom.ifao.egnet.net/index.php/premiere-epreuve" xlink:type="simple">
+        <relationEntry>Première épreuve</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="subjectOf" xlink:href="https://atom.ifao.egnet.net/index.php/deuxieme-epreuve" xlink:type="simple">
+        <relationEntry>Deuxième épreuve</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="subjectOf" xlink:href="https://atom.ifao.egnet.net/index.php/deuxieme-epreuve-2" xlink:type="simple">
+        <relationEntry>Deuxième épreuve</relationEntry>
+      </resourceRelation>
+      <resourceRelation resourceRelationType="subjectOf" xlink:href="https://atom.ifao.egnet.net/index.php/notes-bibliographiques" xlink:type="simple">
+        <relationEntry>Notes bibliographiques</relationEntry>
+      </resourceRelation>
+    </relations>
+  </cpfDescription>
+</eac-cpf>
