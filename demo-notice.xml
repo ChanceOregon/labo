@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eac-cpf xmlns="urn:isbn:1-931666-33-4" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <control>
+    <recordId>FR-IA-EVANS-AJ-1851</recordId>
+    <languageDeclaration>
+      <language languageCode="fre">French</language>
+      <script scriptCode="Latn">Latin</script>
+    </languageDeclaration>
+    <conventionDeclaration>
+      <abbreviation>conventionDeclaration</abbreviation>
+      <citation>ISO 8601-2</citation>
+    </conventionDeclaration>
+    <localTypeDeclaration>
+      <abbreviation>detailLevel</abbreviation>
+      <citation>http://ica-atom.org/doc/RS-2#5.4</citation>
+    </localTypeDeclaration>
+    <localControl localType="detailLevel">
+      <term>Partial</term>
+    </localControl>
+    <sources>
+      <source>
+        <sourceEntry>Encyclopédie Britannica, notices biographiques de l'Ashmolean Museum</sourceEntry>
+      </source>
+    </sources>
+  </control>
+  <cpfDescription>
+    <identity>
+      <entityType>person</entityType>
+      <nameEntry>
+        <part>Evans, Arthur John</part>
+        <authorizedForm>conventionDeclaration</authorizedForm>
+      </nameEntry>
+      <nameEntryParallel>
+        <nameEntry xml:lang="eng" scriptCode="Latn">
+          <part> Sir Arthur Evans ; Sir Arthur John Evans</part>
+          <preferredForm>conventionDeclaration</preferredForm>
+        </nameEntry>
+        <authorizedForm>conventionDeclaration</authorizedForm>
+      </nameEntryParallel>
+    </identity>
+    <description>
+      <existDates>
+        <date>1851-07-08/1941-07-11</date>
+      </existDates>
+      <biogHist id="md5-62ef294f3cb716662d085ced0e59a9c9">
+        <p>Né à Nash Mills (Hertfordshire, Angleterre), fils de l'archéologue et numismate John Evans. Il étudie l'histoire moderne au Brasenose College d'Oxford. D'abord correspondant dans les Balkans pour le Manchester Guardian (expulsé par les autorités autrichiennes en 1882 pour ses prises de position politiques), il devient conservateur de l'Ashmolean Museum à Oxford de 1884 à 1908, supervisant sa modernisation. À partir de 1900, il acquiert et fouille le site de Cnossos en Crète (jusqu'en 1931), révélant ce qu'il nomme la civilisation minoenne et mettant au jour les écritures linéaires A et B. Il est anobli (chevalier) en 1911 et décède à Youlbury (Oxfordshire) en 1941.</p>
+      </biogHist>
+      <occupations>
+        <occupation>
+          <term>Archéologue</term>
+        </occupation>
+        <occupation>
+          <term>Conservateur de musée</term>
+        </occupation>
+      </occupations>
+    </description>
+    <relations>
+      <resourceRelation resourceRelationType="creatorOf" xlink:href="https://demo.accesstomemory.org/d-j-landry-minutes-of-meetings" xlink:type="simple">
+        <relationEntry>D. J. Landry Minutes of Meetings</relationEntry>
+        <dateRange>
+          <fromDate standardDate="1851">1851</fromDate>
+          <toDate standardDate="1941">1941</toDate>
+        </dateRange>
+        <descriptiveNote>
+          <p>1851-1941</p>
+        </descriptiveNote>
+      </resourceRelation>
+    </relations>
+  </cpfDescription>
+</eac-cpf>
