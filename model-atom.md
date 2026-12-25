@@ -28,9 +28,9 @@ SELECT COUNT(\*)
 
 FROM actor a
 
-JOIN actor\_i18n ai ON ai.id = a.id AND ai.culture = 'fr';
+JOIN actor\_i18n ai ON ai.id = a.id AND ai.culture = 'fr'
 
-WHERE ai.dates\_of\_existence IS NULL
+WHERE ai.dates\_of\_existence IS NULL;
 
 
 
