@@ -31,7 +31,7 @@ for url in URLS:
     })
     time.sleep(1)  # pour ne pas surcharger le serveur
 
-with open("notices.csv", "w", newline="", encoding="utf-8") as f:
+with open("notices.csv", "w", newline="", encoding="utf-8-sig") as f:
     w = csv.DictWriter(f, fieldnames=["nom", "dates", "occupations", "identifiant", "url"])
     w.writeheader()
     w.writerows(lignes)
