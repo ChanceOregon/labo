@@ -8,18 +8,34 @@ async function charger() {
   afficher(notices);
 }
 
+function majCompteur() {
+  const toutes = document.querySelectorAll("tbody tr");
+  const visibles = document.querySelectorAll("tbody tr:not([hidden])");
+  document.querySelector("#compteur").textContent =
+    visibles.length + " notices affichées sur " + toutes.length;
+}
+
 function afficher(liste) {
   const tbody = document.querySelector("tbody");
   tbody.innerHTML = "";
   for (const ligne of liste) {
     const tr = document.createElement("tr");
-    for (const valeur of ligne) {
+        ligne.forEach(function (valeur, i) {
       const td = document.createElement("td");
-      td.textContent = valeur;
+      if (i === 4 && valeur) {
+        const a = document.createElement("a");
+        a.href = valeur;
+        a.textContent = "Voir dans AtoM";
+        a.target = "_blank";
+        td.append(a);
+      } else {
+        td.textContent = valeur;
+      }
       tr.append(td);
-    }
+    });
     tbody.append(tr);
   }
+  majCompteur();
 }
 
 charger();
@@ -30,6 +46,7 @@ recherche.addEventListener("input", function () {
   for (const tr of document.querySelectorAll("tbody tr")) {
     const contenu = tr.textContent.toLowerCase();
     tr.hidden = !contenu.includes(tape);
+    majCompteur();
   }
 });
 
