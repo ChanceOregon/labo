@@ -17,6 +17,10 @@ td {
 	text-align: left;
 }
 
+th { 
+	cursor: pointer; 
+}
+
 thead th {
 	position: sticky;
 	top: 0;
